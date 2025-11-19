@@ -13,6 +13,12 @@ This repository contains a minimal, fully functional blockchain implementation i
    ```
    python blockchain.py
    ```
+1.1 On mac
+
+   ```
+   python3 blockchain.py
+   ```
+
 
 2. The script will:
    - Mine a genesis block.
